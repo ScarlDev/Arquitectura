@@ -1,0 +1,1005 @@
+/* WelcomePage.module.css */
+
+.heroSection {
+  /* Matching the deep dark background from the "MiVideollamada" page */
+  background: #1a1a23;
+  min-height: 100vh;
+  /* Removed padding-top here as the navbarHeader will handle the spacing */
+  color: #f0f0f5;
+}
+.summarizeButton {
+  background-color: #6366f1; /* Un azul vibrante */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-transform: uppercase; /* Opcional: texto en mayúsculas */
+  letter-spacing: 0.5px; /* Opcional: espacio entre letras */
+}
+
+.summarizeButton:hover {
+  background-color: #4a54c0; /* Un azul más oscuro al pasar el ratón */
+  transform: translateY(-2px); /* Pequeño efecto de elevación */
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada al pasar el ratón */
+}
+
+.summarizeButton:disabled {
+  background-color: #6c757d; /* Gris para el estado deshabilitado */
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+  opacity: 0.8; /* Menor opacidad para deshabilitado */
+}
+
+.modalCloseButton {
+  background-color: #6c757d; /* Gris para el botón de cerrar */
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+}
+
+.modalCloseButton:hover {
+  background-color: #5a6268; /* Gris más oscuro al pasar el ratón */
+  transform: translateY(-1px);
+}
+.pdfWhiteText {
+  color: #FFFFFF; /* Blanco puro */
+  /* O si estás usando variables CSS de tu tema: */
+  /* color: var(--your-white-color-variable, #FFFFFF); */
+}
+.pollButton {
+  background-color: #6366f1; /* Primary accent color */
+  border-color: #6366f1;
+  color: white;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+.pollButton:hover {
+  border-color: #6366f1;
+  background-color: #6366f1; /* Darken on hover */
+  color: white;
+  transform: translateY(-1px); /* Slight lift */
+}
+/* New style for the main navbar container, similar to RoomsPage.css .rooms-page-header */
+.navbarHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Background color from the provided image */
+  background-color: #2a2a3d;
+  padding: 10px 30px; /* Reduced vertical padding slightly to match the image's height */
+  /* Border bottom from RoomsPage header */
+  border-bottom: 1px solid #3f3f5e;
+  width: 100%; /* Ensure it spans full width */
+  box-sizing: border-box; /* Include padding and border in the element's total width and height */
+  position: fixed; /* Keep it fixed at the top */
+  top: 0;
+  left: 0;
+  z-index: 1000; /* Ensure it's above other content */
+}
+
+.navbarBrand {
+  display: flex;
+  align-items: center;
+  text-decoration: none; /* Remove underline from brand link */
+}
+
+.navbarBrandIcon {
+  /* Using the prominent blue-purple accent color */
+  color: #6366f1;
+  margin-right: 8px; /* Adjusted margin to be closer to the text */
+  /* Font size to match the visual size in the image */
+  font-size: 1.5rem;
+}
+
+/* Style for the brand text, similar to RoomsPage logo text */
+.navbarBrandText {
+  font-size: 1.4rem; /* Adjusted font size to match the image */
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Container for navbar actions (e.g., login/register buttons) */
+.navbarActions {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Space between action items */
+  /* Added specific styling for the user text and icons based on the image */
+  font-size: 1rem;
+  color: #f0f0f5;
+}
+
+/* Style for primary navbar buttons, like 'Registro' */
+.navbarButton {
+  background-color: #6366f1; /* Accent color background */
+  color: #ffffff; /* White text color */
+  padding: 8px 16px; /* Padding for button size */
+  border: none; /* No border initially */
+  border-radius: 8px; /* Rounded corners */
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none; /* Remove underline for links acting as buttons */
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth transitions */
+}
+
+.navbarButton:hover {
+  background-color: #4f46e5; /* Slightly darker accent color on hover */
+  transform: translateY(-2px); /* Slight lift effect on hover */
+}
+
+/* Style for secondary navbar buttons, like 'Entrar' */
+.navbarButtonSecondary {
+  background-color: transparent; /* Transparent background */
+  color: #ffffff; /* White text color */
+  padding: 8px 16px;
+  border: 1px solid #6366f1; /* Border with accent color */
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.navbarButtonSecondary:hover {
+  background-color: #6366f1; /* Fill with accent color on hover */
+  color: #ffffff; /* Keep text white */
+  transform: translateY(-2px); /* Slight lift effect on hover */
+}
+
+
+.hoverLift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hoverLift:hover {
+  transform: translateY(-5px);
+  /* Darker, more subtle shadow for consistency with the new dark theme */
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4) !important;
+}
+
+.backdropBlur {
+  backdrop-filter: blur(10px);
+}
+
+.sectionLight {
+  /* A slightly lighter dark background, similar to internal sections */
+  background-color: #252538;
+  /* Light text color */
+  color: #f1f5f9;
+}
+
+.cardDark {
+    background-color: #1a1a23; /* A slightly darker base for the card */
+    color: #f0f0f5; /* Light text for dark background */
+    border: 1px solid #3d3d5c; /* Subtle border */
+    border-radius: 12px; /* More rounded corners for a modern feel */
+    overflow: hidden; /* Ensures rounded corners apply to children */
+}
+/* Scrollbar styles for modern look */
+.messageArea::-webkit-scrollbar {
+ width: 8px; /* Width of the scrollbar */
+}
+
+.messageArea::-webkit-scrollbar-track {
+ background: #1f1f2e; /* Color of the track */
+ border-radius: 10px;
+}
+
+.messageArea::-webkit-scrollbar-thumb {
+background-color: #555878; /* Color of the scroll thumb */
+ border-radius: 10px; /* Rounded scroll thumb */
+ border: 2px solid #1f1f2e; /* Space around thumb */
+}
+
+.messageArea::-webkit-scrollbar-thumb:hover {
+background-color: #6a6e91; /* Color when hovered */
+}
+/* Message bubbles */
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.myMessageBubble {
+  background-color: #6366f1;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 20px 20px 4px 20px;
+  max-width: 95%;
+  font-size: 0.95em;
+  word-break: break-word;
+  line-height: 1.4;
+}
+
+.otherMessageBubble {
+  background-color: #2e2e40;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 20px 20px 20px 4px;
+  max-width: 95%;
+  font-size: 0.95em;
+  word-break: break-word;
+  line-height: 1.4;
+}
+
+.systemMessage {
+  background-color: #7d7fee;
+  color: white;
+  font-style: italic;
+  padding: 10px 16px;
+  border-radius: 16px;
+  text-align: center;
+  max-width: fit-content;
+  margin: 0 auto;
+  font-size: 0.85em;
+  opacity: 0.9;
+}
+.cardIconContainer {
+  display: inline-flex;
+  padding: 1rem;
+  border-radius: 9999px;
+  margin-bottom: 1rem;
+}
+
+.cardIcon {
+  font-size: 1.5rem;
+  /* Accent color for icons */
+  color: #6366f1;
+}
+
+.footerText {
+  /* A muted color for footer text, similar to the image */
+  color: #888;
+}
+
+.videoIcon {
+  font-size: 3rem;
+  /* Using the primary accent color for key visual elements */
+  color: #6366f1;
+  margin-bottom: 1rem;
+}
+
+/* src/styles/RoomList.css */
+/* Added from your request */
+.room-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+  padding: 20px;
+  width: 100%;
+  justify-content: center;
+  background-color: #1a1a23;
+}
+
+/* Cada tarjeta de sala */
+.room-card {
+  background-color: #2a2a3d;
+  border: 1px solid #3d3d5c;
+  border-radius: 12px;
+  padding: 20px;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.room-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+/* Título de la sala */
+.room-card-title {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #6366f1;
+  margin-bottom: 10px;
+}
+
+/* Descripción o contenido */
+.room-card-description {
+  font-size: 0.95em;
+  color: #d1d1e0;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+/* Botón para entrar a la sala */
+.room-card-button {
+  background-color: #6366f1;
+  color: #ffffff;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.room-card-button:hover {
+  background-color: #4f52d6;
+}
+
+/* Responsive design */
+
+@media (max-width: 1024px) {
+  .room-list-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .room-list-grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .room-list-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+}
+/* Login Page specific styles */
+.loginPageBackground {
+  background: #1a1a23; /* Solid dark background */
+  min-height: 100vh;
+  padding-top: 80px; /* Space for fixed navbar if any */
+}
+
+.loginCardStyle {
+  background-color: #2a2a3d; /* Darker background for the card */
+  border-radius: 12px; /* Rounded corners */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* Deeper shadow */
+  color: #f0f0f5; /* Light text for readability */
+  max-width: 450px; /* Limit the maximum width of the card */
+  margin: auto; /* Center the card horizontally */
+  padding: 30px; /* Reduced padding for a more compact look */
+}
+
+.loginCardTitle {
+  color: #6366f1; /* Accent color for titles */
+}
+
+.loginMutedText {
+  color: #c5c5d8; /* Muted text color */
+}
+
+.loginInputGroupText {
+  background-color: #3f3f5e; /* Background for input group icons */
+  border: 1px solid #3f3f5e;
+  color: #f0f0f5; /* Icon color */
+  border-radius: 8px 0 0 8px; /* Match input border radius */
+}
+
+.loginFormControl {
+    background-color: #2f2f45;
+    color: #f0f0f5;
+    border: 1px solid #3d3d5c;
+    border-radius: 8px 0 0 8px; /* Match input group */
+    padding: 10px 15px;
+    transition: all 0.3s ease;
+}
+
+.loginFormControl::placeholder {
+  color: #94a3b8; /* Placeholder color */
+}
+
+.loginFormControl:focus {
+    background-color: #3a3a50;
+    border-color: #6366f1; /* Highlight on focus */
+    box-shadow: 0 0 0 0.25rem rgba(99, 102, 241, 0.25);
+    color: #ffffff;
+}
+
+.loginPrimaryButton {
+    background-color: #6366f1;
+    border-color: #6366f1;
+    color: #ffffff;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.loginPrimaryButton:hover {
+    background-color: #4f53d3; /* Slightly darker on hover */
+    border-color: #4f53d3;
+    transform: translateY(-1px); /* Slight lift effect */
+}
+.loginPrimaryButton:active {
+    background-color: #3b3e9e;
+    border-color: #3b3e9e;
+    transform: translateY(0);
+}
+.loginSecondaryButton {
+  background-color: transparent;
+  color: #6366f1; /* Accent color text for secondary button */
+  padding: 12px 20px;
+  border: 1px solid #6366f1; /* Border with accent color */
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.loginSecondaryButton:hover {
+  background-color: #6366f1;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.loginAlertDanger {
+  background-color: #a72828; /* Darker red for error alert */
+  color: #ffffff;
+  border-color: #a72828;
+}
+
+.loginBackBtn {
+  background-color: #2a2a3d; /* Dark background for back button */
+  color: #6366f1; /* Accent color for icon */
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.loginBackBtn:hover {
+  background-color: #3d3d5e;
+  transform: translateY(-2px);
+}
+/* Styles relevant to HallPage from WelcomePage.module.css */
+
+.roomsPageWrapper {
+  background-color: #1a1a23; /* Consistent dark background */
+  color: #f0f0f5; /* Light text color */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', sans-serif; /* Consistent font */
+}
+
+/* Styles for the message shown when user is not authenticated */
+.loginPageBackground {
+  background: #1a1a23; /* Solid dark background */
+  min-height: 100vh;
+  padding-top: 80px; /* Space for fixed navbar if any */
+}
+
+.loginPrimaryButton {
+  background-color: #6366f1; /* Primary accent color */
+  color: #ffffff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.loginPrimaryButton:hover {
+  background-color: #4f46e5;
+  transform: translateY(-2px);
+}
+
+/* Add more styles from WelcomePage.module.css if other components in HallPage need them directly */
+/* For example, if ChatComponent, PdfComponent, CameraComponent use specific shared styles,
+   they would also be listed here or in their own specific CSS files. */
+/* WelcomePage.module.css */
+
+.heroSection {
+  /* Matching the deep dark background from the "MiVideollamada" page */
+  background: #1a1a23;
+  min-height: 100vh;
+  /* Removed padding-top here as the navbarHeader will handle the spacing */
+  color: #f0f0f5;
+}
+
+/* New style for the main navbar container, similar to RoomsPage.css .rooms-page-header */
+.navbarHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Background color from the provided image */
+  background-color: #2a2a3d;
+  padding: 10px 30px; /* Reduced vertical padding slightly to match the image's height */
+  /* Border bottom from RoomsPage header */
+  border-bottom: 1px solid #3f3f5e;
+  width: 100%; /* Ensure it spans full width */
+  box-sizing: border-box; /* Include padding and border in the element's total width and height */
+  position: fixed; /* Keep it fixed at the top */
+  top: 0;
+  left: 0;
+  z-index: 1000; /* Ensure it's above other content */
+}
+
+.navbarBrand {
+  display: flex;
+  align-items: center;
+  text-decoration: none; /* Remove underline from brand link */
+}
+
+.navbarBrandIcon {
+  /* Using the prominent blue-purple accent color */
+  color: #6366f1;
+  margin-right: 8px; /* Adjusted margin to be closer to the text */
+  /* Font size to match the visual size in the image */
+  font-size: 1.5rem;
+}
+
+/* Style for the brand text, similar to RoomsPage logo text */
+.navbarBrandText {
+  font-size: 1.4rem; /* Adjusted font size to match the image */
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Container for navbar actions (e.g., login/register buttons) */
+.navbarActions {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Space between action items */
+  /* Added specific styling for the user text and icons based on the image */
+  font-size: 1rem;
+  color: #f0f0f5;
+}
+
+/* Style for primary navbar buttons, like 'Registro' */
+.navbarButton {
+  background-color: #6366f1; /* Accent color background */
+  color: #ffffff; /* White text color */
+  padding: 8px 16px; /* Padding for button size */
+  border: none; /* No border initially */
+  border-radius: 8px; /* Rounded corners */
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none; /* Remove underline for links acting as buttons */
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth transitions */
+}
+
+.navbarButton:hover {
+  background-color: #4f46e5; /* Slightly darker accent color on hover */
+  transform: translateY(-2px); /* Slight lift effect on hover */
+}
+
+/* Style for secondary navbar buttons, like 'Entrar' */
+.navbarButtonSecondary {
+  background-color: transparent; /* Transparent background */
+  color: #ffffff; /* White text color */
+  padding: 8px 16px;
+  border: 1px solid #6366f1; /* Border with accent color */
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.navbarButtonSecondary:hover {
+  background-color: #6366f1; /* Fill with accent color on hover */
+  color: #ffffff; /* Keep text white */
+  transform: translateY(-2px); /* Slight lift effect on hover */
+}
+
+
+.hoverLift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hoverLift:hover {
+  transform: translateY(-5px);
+  /* Darker, more subtle shadow for consistency with the new dark theme */
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4) !important;
+}
+
+.backdropBlur {
+  backdrop-filter: blur(10px);
+}
+
+.sectionLight {
+  /* A slightly lighter dark background, similar to internal sections */
+  background-color: #252538;
+  /* Light text color */
+  color: #f1f5f9;
+}
+
+.cardDark {
+  /* Matching the background of the cards in the "MiVideollamada" image */
+  background-color: #2f2f45 !important;
+  /* Light text color for card content */
+  color: #e0e0e0;
+  border: none;
+}
+
+.cardIconContainer {
+  display: inline-flex;
+  padding: 1rem;
+  border-radius: 9999px;
+  margin-bottom: 1rem;
+}
+
+.cardIcon {
+  font-size: 1.5rem;
+  /* Accent color for icons */
+  color: #6366f1;
+}
+
+.footerText {
+  /* A muted color for footer text, similar to the image */
+  color: #888;
+}
+
+.videoIcon {
+  font-size: 3rem;
+  /* Using the primary accent color for key visual elements */
+  color: #6366f1;
+  margin-bottom: 1rem;
+}
+
+/* src/styles/RoomList.css */
+/* Added from your request */
+.room-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+  padding: 20px;
+  width: 100%;
+  justify-content: center;
+  background-color: #1a1a23;
+}
+
+/* Cada tarjeta de sala */
+.room-card {
+  background-color: #2a2a3d;
+  border: 1px solid #3d3d5c;
+  border-radius: 12px;
+  padding: 20px;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.room-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+/* Título de la sala */
+.room-card-title {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #6366f1;
+  margin-bottom: 10px;
+}
+
+/* Descripción o contenido */
+.room-card-description {
+  font-size: 0.95em;
+  color: #d1d1e0;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+/* Botón para entrar a la sala */
+.room-card-button {
+  background-color: #6366f1;
+  color: #ffffff;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.room-card-button:hover {
+  background-color: #4f52d6;
+}
+
+/* Responsive design */
+
+@media (max-width: 1024px) {
+  .room-list-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .room-list-grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .room-list-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+}
+
+/* Login Page specific styles */
+.loginPageBackground {
+  background: #1a1a23; /* Solid dark background */
+  min-height: 100vh;
+  padding-top: 80px; /* Space for fixed navbar if any */
+}
+
+.loginCardStyle {
+  background-color: #2a2a3d; /* Darker background for the card */
+  border-radius: 12px; /* Rounded corners */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* Deeper shadow */
+  color: #f0f0f5; /* Light text for readability */
+  max-width: 450px; /* Limit the maximum width of the card */
+  margin: auto; /* Center the card horizontally */
+  padding: 30px; /* Reduced padding for a more compact look */
+}
+
+.loginCardTitle {
+  color: #6366f1; /* Accent color for titles */
+}
+
+.loginMutedText {
+  color: #c5c5d8; /* Muted text color */
+}
+
+.loginInputGroupText {
+  background-color: #3f3f5e; /* Background for input group icons */
+  border: 1px solid #3f3f5e;
+  color: #f0f0f5; /* Icon color */
+  border-radius: 8px 0 0 8px; /* Match input border radius */
+}
+
+.loginFormControl {
+  background-color: #1a1a23; /* Darker background for inputs */
+  border: 1px solid #3f3f5e;
+  color: #f0f0f5; /* Text color in inputs */
+  border-radius: 0 8px 8px 0; /* Match input border radius */
+}
+
+.loginFormControl::placeholder {
+  color: #94a3b8; /* Placeholder color */
+}
+
+.loginFormControl:focus {
+  background-color: #1a1a23; /* Keep dark background on focus */
+  border-color: #6366f1; /* Accent border on focus */
+  box-shadow: 0 0 0 0.25rem rgba(99, 102, 241, 0.25); /* Accent shadow on focus */
+  color: #f0f0f5;
+}
+
+.loginPrimaryButton {
+  background-color: #6366f1; /* Primary accent color */
+  color: #ffffff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.loginPrimaryButton:hover {
+  background-color: #4f46e5;
+  transform: translateY(-2px);
+}
+
+.loginSecondaryButton {
+  background-color: transparent;
+  color: #6366f1; /* Accent color text for secondary button */
+  padding: 12px 20px;
+  border: 1px solid #6366f1; /* Border with accent color */
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.loginSecondaryButton:hover {
+  background-color: #6366f1;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.loginAlertDanger {
+  background-color: #a72828; /* Darker red for error alert */
+  color: #ffffff;
+  border-color: #a72828;
+}
+
+.loginBackBtn {
+  background-color: #2a2a3d; /* Dark background for back button */
+  color: #6366f1; /* Accent color for icon */
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.loginBackBtn:hover {
+  background-color: #3d3d5e;
+  transform: translateY(-2px);
+}
+
+/* PDF Component specific styles */
+.pdfCardHeader {
+  background-color: #2a2a3d; /* Dark header background */
+  color: #f0f0f5; /* Light text */
+  border-bottom: 1px solid #3f3f5e;
+}
+
+.pdfCardBody {
+  background-color: #1f1f2e; /* Dark body background */
+  color: #f0f0f5; /* Light text */
+}
+
+.pdfUploadArea {
+  border-color: #3f3f5e; /* Darker border for upload area */
+  color: #c5c5d8; /* Muted text color */
+  background-color: #1a1a23; /* Dark background for upload area */
+}
+
+.pdfUploadAreaActive {
+  border-color: #6366f1; /* Accent border on drag active */
+  background-color: rgba(99, 102, 241, 0.1); /* Subtle accent background */
+}
+
+.pdfUploadIcon {
+  color: #6366f1; /* Accent color for upload icon */
+}
+
+.pdfButtonSuccess {
+  background-color: #28a745; /* Green for success action */
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.pdfButtonSuccess:hover {
+  background-color: #218838;
+  transform: translateY(-1px);
+}
+
+.pdfListGroup {
+  background-color: #1f1f2e; /* Dark background for list group container */
+  border: 1px solid #3d3d5c; /* Border for the list container */
+  border-radius: 8px;
+}
+
+.pdfListGroupItem {
+  background-color: #2a2a3d; /* Darker background for list item */
+  color: #f0f0f5; /* Light text */
+  border-bottom: 1px solid #3f3f5e; /* Separator between items */
+}
+
+.pdfListGroupItem:last-child {
+  border-bottom: none; /* No border for the last item */
+}
+
+.pdfMutedText {
+  color: #bbbbcc; /* Muted text for file details */
+}
+
+.pdfActionButtonGroup .btn {
+  background-color: #334155; /* Dark background for individual buttons in group */
+  color: #f0f0f5; /* Light text for buttons */
+  border: 1px solid #3f3f5e; /* Subtle border */
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pdfActionButtonGroup .btn:hover {
+  background-color: #6366f1; /* Accent hover for all action buttons */
+  color: #ffffff;
+  border-color: #6366f1;
+}
+
+/* Specific colors for action buttons (can override general btn hover if needed) */
+.pdfActionButtonGroup .btn-outline-primary:hover {
+  background-color: #6366f1; /* Preview */
+}
+.pdfActionButtonGroup .btn-outline-success:hover {
+  background-color: #28a745; /* Download */
+}
+.pdfActionButtonGroup .btn-outline-danger:hover {
+  background-color: #dc3545; /* Delete */
+}
+
+.pdfPreviewFrame {
+  border: 1px solid #3f3f5e; /* Border for the iframe preview */
+  background-color: #1a1a23; /* Dark background for the preview area */
+}
+
+/* Modal/Message Box Styles */
+.customModalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.customModalContent {
+  background-color: #2a2a3d;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  color: #f0f0f5;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+}
+
+.customModalContent h3 {
+  color: #6366f1;
+  margin-bottom: 20px;
+}
+
+.customModalContent p {
+  margin-bottom: 25px;
+}
+
+.customModalContent .btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.customModalContent .btn-confirm {
+  background-color: #6366f1;
+  color: #ffffff;
+  border: none;
+  margin-right: 10px;
+}
+
+.customModalContent .btn-confirm:hover {
+  background-color: #4f46e5;
+  transform: translateY(-2px);
+}
+
+.customModalContent .btn-cancel {
+  background-color: transparent;
+  color: #c5c5d8;
+  border: 1px solid #3f3f5e;
+}
+
+.customModalContent .btn-cancel:hover {
+  background-color: #3f3f5e;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+

@@ -1,0 +1,221 @@
+/* Navbar.module.css */
+
+/* Base style for the main navbar container */
+.navbarHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2a2a3d; /* Dark background from previous designs */
+  padding: 10px 30px; /* Consistent padding */
+  border-bottom: 1px solid #3f3f5e; /* Subtle border */
+  width: 100%;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000; /* Ensure it stays on top */
+}
+
+/* Container for the left side of the navbar: Brand and main navigation links */
+.navbarLeft {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Space between brand and nav links */
+}
+
+/* Style for the brand logo and text container */
+.navbarBrand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+/* Style for the logo icon */
+.navbarBrandIcon {
+  color: #6366f1; /* Accent color */
+  margin-right: 8px;
+  font-size: 1.5rem;
+}
+
+/* Style for the logo text */
+.navbarBrandText {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Styles for navigation links (e.g., Debates Públicos, Mis Debates) */
+.navbarNav {
+  display: flex;
+  list-style: none; /* Remove bullet points */
+  padding: 0;
+  margin: 0;
+}
+
+.navItem {
+  margin-right: 15px; /* Space between nav items */
+}
+
+.navLink {
+  color: #c5c5d8; /* Muted text color */
+  transition: color 0.2s ease;
+  padding: 8px 10px; /* Adjusted padding for a tighter look */
+  text-decoration: none; /* Ensure no underline */
+  font-size: 0.95rem; /* Slightly smaller font size */
+}
+
+.navLink:hover {
+  color: #ffffff; /* White on hover */
+}
+
+/* Styles for the user dropdown button container */
+.userDropdownToggle {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px; /* Adjusted padding for a more compact button */
+  border: 1px solid #3f3f5e; /* Darker, subtle border */
+  border-radius: 20px; /* More rounded pill shape */
+  background-color: #1a1a23; /* Darker background for the button */
+  color: #f0f0f5; /* Light text color */
+  font-size: 0.95rem; /* Slightly smaller font size */
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2); /* Subtle shadow */
+}
+
+.userDropdownToggle:hover {
+  background-color: #252538; /* Slightly lighter dark on hover */
+  border-color: #6366f1; /* Accent border on hover */
+  transform: translateY(-1px); /* Slight lift effect */
+}
+
+/* Style for the user avatar/icon inside the dropdown toggle */
+.userAvatar {
+  width: 28px; /* Slightly smaller avatar */
+  height: 28px;
+  border-radius: 50%;
+  background-color: #6366f1; /* Accent background for the person icon */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px; /* Spacing between avatar and name */
+}
+
+.userAvatarIcon {
+  color: #ffffff; /* White icon color */
+  font-size: 0.9rem; /* Smaller icon size */
+}
+
+/* Style for the dropdown arrow */
+.dropdownArrow {
+  color: #c5c5d8; /* Muted color for the arrow */
+  transition: transform 0.3s ease;
+  margin-left: 5px; /* Add some space before the arrow */
+}
+
+.dropdownArrowOpen {
+  transform: rotate(180deg);
+}
+
+/* Styles for the dropdown menu itself */
+.dropdownMenu {
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  min-width: 250px; /* Slightly smaller min-width */
+  background-color: #2a2a3d; /* Dark background for dropdown */
+  border-radius: 12px; /* Less rounded corners */
+  border: 1px solid #3f3f5e; /* Subtle border */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4); /* Adjusted shadow */
+  padding: 0;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+/* User info header inside dropdown */
+.dropdownHeader {
+  background: #1a1a23; /* Even darker background */
+  color: #f0f0f5;
+  border-bottom: 1px solid #3f3f5e;
+  padding: 12px 20px; /* Adjusted padding */
+}
+
+.dropdownHeaderAvatar {
+  width: 36px; /* Slightly smaller avatar */
+  height: 36px;
+  border-radius: 50%;
+  background-color: #6366f1; /* Accent background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+}
+
+.dropdownHeaderAvatarIcon {
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.dropdownHeaderTextSmall {
+  opacity: 0.75;
+  color: #c5c5d8;
+  font-size: 0.85rem; /* Slightly smaller text */
+}
+
+/* Dropdown menu items */
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px; /* Adjusted padding */
+  border: none;
+  background-color: transparent;
+  width: 100%;
+  text-align: left;
+  color: #f0f0f5;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  font-size: 0.9rem; /* Slightly smaller font size */
+}
+
+.dropdownItem:hover {
+  background-color: rgba(99, 102, 241, 0.1); /* Subtle accent hover */
+  color: #ffffff;
+}
+
+.dropdownItemIcon {
+  margin-right: 12px; /* Adjusted margin */
+  color: #c5c5d8;
+}
+
+/* Specific style for logout item */
+.logoutItem {
+  color: #dc3545;
+}
+
+.logoutItem:hover {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #ffffff;
+}
+
+.logoutItemIcon {
+  color: #dc3545;
+}
+
+.dropdownDivider {
+  border-color: #3f3f5e;
+  margin: 6px 10px; /* Adjusted margin */
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .navbarBrandText {
+    display: none; /* Hide text on smaller screens if desired, keeping only icon */
+  }
+  .navLink {
+    display: none; /* Hide nav links on smaller screens if you have a mobile menu */
+  }
+  .navbarLeft {
+    gap: 10px; /* Smaller gap on mobile */
+  }
+}
+

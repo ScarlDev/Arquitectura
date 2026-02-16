@@ -1,0 +1,9 @@
+
+[
+  {
+    "origin": ["http://localhost:5173", "https://miniature-winner-wvj45j76qqf5ppw-4000.app.github.dev/"],
+    "method": ["GET", "PUT", "POST", "DELETE", "HEAD"],
+    "responseHeader": ["Content-Type", "x-goog-meta-custom-header"],
+    "maxAgeSeconds": 3600
+  }
+]

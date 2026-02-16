@@ -1,0 +1,101 @@
+/* Login Page specific styles */
+.loginPageBackground {
+  background: #1a1a23; /* Solid dark background */
+  min-height: 100vh;
+  padding-top: 80px; /* Space for fixed navbar if any */
+}
+
+.loginCardStyle {
+  background-color: #2a2a3d; /* Darker background for the card */
+  border-radius: 12px; /* Rounded corners */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* Deeper shadow */
+  color: #f0f0f5; /* Light text for readability */
+  max-width: 450px; /* Limit the maximum width of the card */
+  margin: auto; /* Center the card horizontally */
+  padding: 30px; /* Reduced padding for a more compact look */
+}
+
+.loginCardTitle {
+  color: #6366f1; /* Accent color for titles */
+}
+
+.loginMutedText {
+  color: #c5c5d8; /* Muted text color */
+}
+
+.loginInputGroupText {
+  background-color: #3f3f5e; /* Background for input group icons */
+  border: 1px solid #3f3f5e;
+  color: #f0f0f5; /* Icon color */
+  border-radius: 8px 0 0 8px; /* Match input border radius */
+}
+
+.loginFormControl {
+  background-color: #1a1a23; /* Darker background for inputs */
+  border: 1px solid #3f3f5e;
+  color: #f0f0f5; /* Text color in inputs */
+  border-radius: 0 8px 8px 0; /* Match input border radius */
+}
+
+.loginFormControl::placeholder {
+  color: #94a3b8; /* Placeholder color */
+}
+
+.loginFormControl:focus {
+  background-color: #1a1a23; /* Keep dark background on focus */
+  border-color: #6366f1; /* Accent border on focus */
+  box-shadow: 0 0 0 0.25rem rgba(99, 102, 241, 0.25); /* Accent shadow on focus */
+  color: #f0f0f5;
+}
+
+.loginPrimaryButton {
+  background-color: #6366f1; /* Primary accent color */
+  color: #ffffff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.loginPrimaryButton:hover {
+  background-color: #4f46e5;
+  transform: translateY(-2px);
+}
+
+.loginSecondaryButton {
+  background-color: transparent;
+  color: #6366f1; /* Accent color text for secondary button */
+  padding: 12px 20px;
+  border: 1px solid #6366f1; /* Border with accent color */
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.loginSecondaryButton:hover {
+  background-color: #6366f1;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.loginAlertDanger {
+  background-color: #a72828; /* Darker red for error alert */
+  color: #ffffff;
+  border-color: #a72828;
+}
+
+.loginBackBtn {
+  background-color: #2a2a3d; /* Dark background for back button */
+  color: #6366f1; /* Accent color for icon */
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.loginBackBtn:hover {
+  background-color: #3d3d5e;
+  transform: translateY(-2px);
+}

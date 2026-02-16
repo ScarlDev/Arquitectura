@@ -1,0 +1,71 @@
+/* CreateRoomModal.css */
+
+.custom-room-modal .modal-content {
+  background-color: #1a1a23; /* fondo principal oscuro */
+  color: #f0f0f0;
+  border-radius: 16px;
+  border: 1px solid #2a2a3d;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.4);
+}
+
+.modal-header-dark {
+  background-color: #212132;
+  border-bottom: 1px solid #2e2e40;
+  color: #ffffff;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  font-weight: bold;
+}
+
+.modal-body-dark {
+  background-color: #1a1a23;
+  padding: 1.5rem 2rem;
+}
+
+.modal-footer-dark {
+  background-color: #212132;
+  border-top: 1px solid #2e2e40;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+.custom-input {
+  background-color: #2a2a3d;
+  color: #ffffff;
+  border: 1px solid #3d3d5c;
+  border-radius: 10px;
+}
+
+.custom-input::placeholder {
+  color: #999;
+}
+
+.custom-input:focus {
+  border-color: #6366f1; /* violeta azul */
+  box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.4);
+}
+
+.custom-checkbox .form-check-input {
+  background-color: #2a2a3d;
+  border: 1px solid #555;
+}
+
+.custom-checkbox .form-check-label {
+  color: #f0f0f0;
+}
+
+.create-button {
+  background-color: #6366f1;
+  border-color: #6366f1;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.create-button:hover {
+  background-color: #4f52d6;
+  border-color: #4f52d6;
+}
+
+.icon-title {
+  margin-right: 8px;
+}

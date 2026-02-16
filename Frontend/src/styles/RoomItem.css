@@ -1,0 +1,110 @@
+/* src/components/RoomItem.css  <--- Renamed from RoomCard.css */
+
+.room-card {
+    background-color: #2F3136; /* Darker background for the card */
+    border: 1px solid #36393F; /* Subtle darker border */
+    border-radius: 8px; /* Slightly less rounded than the main container, common in Discord */
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Stronger, darker shadow for depth */
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 220px; /* Ensure a consistent minimum height */
+    position: relative;
+    overflow: hidden;
+}
+
+.room-card:hover {
+    transform: translateY(-5px); /* Gentle lift on hover */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45); /* More pronounced shadow */
+    background-color: #36393F; /* Slightly lighter on hover */
+}
+
+.room-card-title {
+    font-size: 1.6em;
+    color: #FFFFFF; /* White for title */
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.room-card-description {
+    font-size: 0.95em;
+    color: #B9BBBE; /* Light grey for description */
+    line-height: 1.5;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.room-card-meta-group {
+    margin-bottom: 25px;
+    font-size: 0.9em;
+    color: #8E9297; /* Muted grey for meta info */
+}
+
+.room-card-meta-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.room-card-icon {
+    margin-right: 8px;
+    color: #7289DA; /* Discord blue for icons */
+    font-size: 1.1em;
+}
+
+.meta-value {
+    color: #DCDDE0; /* Slightly lighter value text */
+    font-weight: 500;
+}
+
+.room-card-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+}
+
+.join-button {
+    background-color: #5865F2; /* Discord button blue */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    width: 100%; /* Make button full width within the card */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.join-button:hover {
+    background-color: #4752C4; /* Darker blue on hover */
+    transform: translateY(-1px);
+}
+
+.button-icon {
+    font-size: 1.1em;
+}
+
+/* Responsive adjustments for cards */
+@media (max-width: 480px) {
+    .room-card {
+        padding: 20px;
+        min-height: unset;
+    }
+    .room-card-title {
+        font-size: 1.5em;
+    }
+    .room-card-description {
+        font-size: 0.88em;
+    }
+    .join-button {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+}

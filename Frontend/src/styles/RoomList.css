@@ -1,0 +1,224 @@
+/* src/styles/RoomList.css */
+
+.room-list-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    padding: 20px;
+    width: 100%;
+    justify-content: center;
+    background-color: #1a1a23;
+}
+
+/* Cada tarjeta de sala */
+.room-card {
+    background-color: #2a2a3d;
+    border: 1px solid #3d3d5c;
+    border-radius: 12px;
+    padding: 20px;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+/* Título de la sala */
+.room-card-title {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #6366f1;
+    margin-bottom: 10px;
+}
+
+/* Descripción o contenido */
+.room-card-description {
+    font-size: 0.95em;
+    color: #d1d1e0;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Allows description to take available space */
+}
+
+/* Botón para entrar a la sala */
+.room-card-button {
+    background-color: #6366f1;
+    color: #ffffff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    width: 100%; /* Make button full width of the card */
+}
+
+.room-card-button:hover {
+    background-color: #4f52d6;
+}
+
+/* --- Modal Styles (Updated to match provided image) --- */
+
+/* Overall Modal Content */
+.modal-content {
+    background-color: #2A2C3F; /* Dark background from image */
+    border: 1px solid #3d3d5c; /* Slightly darker border for depth */
+    border-radius: 8px; /* Slightly less rounded than cards, matching image */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4); /* Deeper shadow */
+    color: #ffffff; /* White text */
+}
+
+/* Modal Header */
+.modal-header {
+    border-bottom: 1px solid #3d3d5c; /* Separator color */
+    padding: 15px 20px;
+    display: flex; /* Ensure title and close button are on the same line */
+    justify-content: space-between; /* Space out title and close button */
+    align-items: center;
+}
+
+.modal-title {
+    color: #C0C4F6; /* Lighter purple/blue for title, matching image */
+    font-weight: bold;
+    font-size: 1.25em; /* Slightly larger */
+}
+
+/* Close button (the 'x') */
+.btn-close {
+    background-color: transparent; /* No background */
+    border: none;
+    font-size: 1.5em; /* Larger 'x' */
+    color: #d1d1e0; /* Light gray 'x' color */
+    opacity: 0.7;
+    transition: opacity 0.2s ease;
+    padding: 0; /* Remove default padding */
+    margin: -5px -5px 0 0; /* Adjust position slightly if needed */
+}
+
+.btn-close:hover {
+    opacity: 1;
+    color: #ffffff; /* White 'x' on hover */
+}
+
+/* Modal Body */
+.modal-body {
+    padding: 20px;
+}
+
+/* Form Label */
+.form-label {
+    color: #d1d1e0; /* Consistent light gray text */
+    font-weight: 500;
+    margin-bottom: 8px;
+    font-size: 0.95em; /* Slightly smaller than title */
+}
+
+/* Form Control (Input Field) */
+.form-control {
+    background-color: #1A1C29; /* Very dark input background, matching image */
+    border: 1px solid #4D4E67; /* Distinct border for input field */
+    color: #d1d1e0; /* Light gray text input */
+    padding: 10px 12px;
+    border-radius: 6px; /* Slightly less rounded for inputs */
+    font-size: 0.9em; /* Smaller font for input text */
+}
+
+.form-control::placeholder {
+    color: #7C7E95; /* Muted placeholder text, matching image */
+    opacity: 1; /* Ensure placeholder is not too transparent */
+}
+
+.form-control:focus {
+    background-color: #1A1C29; /* Keep background on focus */
+    border-color: #6366f1; /* Highlight border on focus */
+    box-shadow: 0 0 0 0.15rem rgba(99, 102, 241, 0.25); /* Subtle glow on focus */
+    color: #d1d1e0;
+}
+
+/* Error Message */
+div[style*="color: red"] { /* Targeting the inline style for error */
+    font-size: 0.85em; /* Slightly smaller error text */
+    margin-top: 15px;
+    padding: 8px 12px;
+    background-color: #4D2D2D; /* Darker red background for error */
+    border-radius: 6px;
+    color: #FF7070 !important; /* Lighter red text for contrast */
+    text-align: left; /* Align error text left */
+    border: 1px solid #703737; /* Red border for error box */
+}
+
+/* Modal Footer (for buttons) */
+.modal-footer {
+    border-top: none; /* No top border in the image */
+    padding: 20px; /* More padding for buttons area */
+    display: flex;
+    justify-content: flex-end; /* Align buttons to the right */
+    gap: 15px; /* More space between buttons */
+}
+
+/* Specific button styles for modal - Cancel Button */
+.modal-body .btn-secondary,
+.modal-footer .btn-secondary { /* Apply to both if used in body or footer */
+    background-color: transparent; /* Transparent background */
+    border: 1px solid #4D4E67; /* Border matching input fields */
+    color: #d1d1e0; /* Light gray text color */
+    padding: 10px 20px;
+    border-radius: 6px; /* Rounded corners */
+    font-weight: 500;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.modal-body .btn-secondary:hover,
+.modal-footer .btn-secondary:hover {
+    background-color: #3D3E54; /* Subtle dark background on hover */
+    border-color: #6366f1; /* Purple border on hover */
+    color: #6366f1; /* Purple text on hover */
+}
+
+/* Specific button styles for modal - Primary Button (Crear Sala/Entrar) */
+.modal-body .btn-primary,
+.modal-footer .btn-primary { /* Apply to both if used in body or footer */
+    background-color: #5865F2; /* Discord-like blue/purple */
+    border: none; /* No border */
+    color: #ffffff; /* White text */
+    padding: 10px 20px;
+    border-radius: 6px; /* Rounded corners */
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.modal-body .btn-primary:hover,
+.modal-footer .btn-primary:hover {
+    background-color: #4752C4; /* Darker blue/purple on hover */
+}
+
+/* Responsive design */
+
+@media (max-width: 1024px) {
+    .room-list-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .room-list-grid {
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .room-list-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        max-width: 360px;
+        margin: 0 auto;
+    }
+}

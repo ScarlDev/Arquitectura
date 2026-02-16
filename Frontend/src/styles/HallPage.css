@@ -1,0 +1,37 @@
+/* Styles relevant to HallPage from WelcomePage.module.css */
+
+.roomsPageWrapper {
+  background-color: #1a1a23; /* Consistent dark background */
+  color: #f0f0f5; /* Light text color */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', sans-serif; /* Consistent font */
+}
+
+/* Styles for the message shown when user is not authenticated */
+.loginPageBackground {
+  background: #1a1a23; /* Solid dark background */
+  min-height: 100vh;
+  padding-top: 80px; /* Space for fixed navbar if any */
+}
+
+.loginPrimaryButton {
+  background-color: #6366f1; /* Primary accent color */
+  color: #ffffff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.loginPrimaryButton:hover {
+  background-color: #4f46e5;
+  transform: translateY(-2px);
+}
+
+/* Add more styles from WelcomePage.module.css if other components in HallPage need them directly */
+/* For example, if ChatComponent, PdfComponent, CameraComponent use specific shared styles,
+   they would also be listed here or in their own specific CSS files. */

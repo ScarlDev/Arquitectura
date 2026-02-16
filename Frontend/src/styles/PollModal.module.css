@@ -1,0 +1,360 @@
+/* src/styles/PollModal.module.css */
+
+.modalBackdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    background-color: rgba(0, 0, 0, 0.5); /* Slightly darker for better contrast with blur */
+    backdrop-filter: blur(8px); /* Increased blur for a softer effect */
+    -webkit-backdrop-filter: blur(8px); /* For Safari compatibility */
+    /* Animaciones eliminadas */
+}
+
+/* @keyframes fadeIn y @keyframes slideIn ya no son necesarias si la propiedad animation se elimina */
+
+.modalDialog {
+    max-width: 650px; /* Ajustado para que sea más ancho */
+    width: 90%;
+    background: #1f1f2e;
+    border-radius: 12px; /* More rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6); /* More pronounced shadow */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    /* Animaciones eliminadas */
+}
+
+.modalHeader {
+    background-color: #2a2a3d;
+    color: #f0f0f5;
+    padding: 18px 25px; /* Increased padding */
+    border-bottom: 1px solid #3d3d5c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modalTitle {
+    margin-bottom: 0;
+    font-size: 1.4rem; /* Larger, more prominent title */
+    font-weight: 600; /* Slightly bolder title */
+    color: #f8f8fc;
+}
+
+.modalCloseButton {
+    background: none;
+    border: none;
+    color: #c5c5d8; /* Softer color for close button */
+    font-size: 2rem; /* Larger 'x' for easier clicking */
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.modalCloseButton:hover {
+    opacity: 1;
+    color: #ffffff; /* White on hover */
+}
+
+.modalBody {
+    padding: 25px; /* Increased padding */
+    color: #e0e0e0; /* Slightly lighter text for readability */
+    flex-grow: 1;
+    overflow-y: auto;
+    font-size: 0.95rem; /* Base font size for body text */
+}
+
+/* Styles for form elements within the modal */
+.formControl {
+    background-color: #2f2f45;
+    color: #f0f0f5;
+    border: 1px solid #4a4a60; /* Slightly clearer border */
+    border-radius: 8px; /* More rounded inputs */
+    padding: 12px 18px; /* More generous padding */
+    width: 100%;
+    box-sizing: border-box; /* Include padding in width calculation */
+}
+
+.formControl:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.3); /* Clearer focus indication */
+    background-color: #2f2f45; /* Prevent background change on focus */
+}
+
+.formControl::placeholder {
+    color: #9999b0;
+    opacity: 0.8;
+}
+
+/* Clases de Bootstrap convertidas a CSS Modules para consistencia */
+.mb3 { /* Consistent margin-bottom (20px) */
+    margin-bottom: 20px;
+}
+
+.mt1 { /* Margin-top for character counter */
+    margin-top: 5px;
+}
+
+.mt3 { /* Margin-top for alerts and sections */
+    margin-top: 20px;
+}
+
+.textEnd {
+    text-align: right;
+}
+
+.textMuted {
+    color: #b0b0c0 !important; /* Lighter muted text */
+    font-size: 0.85em; /* Slightly smaller for ancillary text */
+}
+
+/* Alert styles */
+.alert {
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    border: 1px solid transparent;
+    border-radius: 0.25rem;
+}
+
+.alertDanger {
+    color: #dc3545; /* Red text */
+    background-color: #4a1f24; /* Darker red background */
+    border-color: #6a2e34;
+}
+
+.alertSuccess {
+    color: #28a745; /* Green text */
+    background-color: #2a4a2c; /* Darker green background */
+    border-color: #3e6a40;
+}
+
+.modalFooter {
+    padding: 15px 25px; /* Increased padding */
+    border-top: 1px solid #3d3d5c;
+    background-color: #2a2a3d; /* Consistent with header background */
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px; /* Space between buttons */
+}
+
+.btnSecondary {
+    background-color: #5a5a75; /* Darker secondary button */
+    border-color: #5a5a75;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btnSecondary:hover {
+    background-color: #4a4a60;
+    border-color: #4a4a60;
+}
+
+.btnPrimary {
+    background-color: #6366f1;
+    border-color: #6366f1;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+}
+
+.btnPrimary:hover {
+    background-color: #4f52d1;
+    border-color: #4f52d1;
+    transform: translateY(-1px);
+}
+
+.btnPrimary:active {
+    transform: translateY(0);
+}
+
+/* Specific styles for poll elements */
+.inputGroup {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px; /* Consistent margin */
+}
+
+.inputGroup .formControl { /* Ensures consistency for input within input-group */
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.btnDanger { /* Renamed from .inputGroup .btn-danger for direct use */
+    background-color: #e74c3c; /* Brighter red */
+    border-color: #e74c3c;
+    color: #ffffff;
+    border-radius: 0 8px 8px 0; /* Only right side rounded */
+    padding: 12px 18px; /* Match input padding */
+    font-size: 1rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btnDanger:hover {
+    background-color: #c0392b;
+    border-color: #c0392b;
+}
+
+.formCheck { /* Added class for radio button container */
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.formCheckInput {
+    margin-right: 12px; /* More space between radio and label */
+    width: 1.2em; /* Larger radio button */
+    height: 1.2em; /* Larger radio button */
+    border: 2px solid #5a5a75; /* Custom border color */
+    background-color: #3d3d5c; /* Background for unchecked radio */
+    cursor: pointer;
+    flex-shrink: 0; /* Prevent shrinking */
+}
+
+.formCheckInput:checked {
+    background-color: #6366f1; /* Custom checked color */
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.3); /* Focus-like glow on checked */
+}
+
+.formCheckInput:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    background-color: #4a4a60; /* Greyer disabled background */
+}
+
+.formCheckLabel {
+    color: #e0e0e0; /* Matches body text color */
+    font-size: 1rem; /* Clearer option text */
+    display: flex; /* Allow content inside label to be flexed */
+    align-items: center;
+    gap: 8px; /* Space for the vote count */
+    cursor: pointer; /* Indicate clickable area */
+    flex-grow: 1; /* Allow label to take available space */
+}
+
+.formCheckLabel:hover:not(.formCheckInput:disabled + &) { /* Only hover if not disabled */
+    color: #ffffff;
+}
+
+.pollQuestion {
+    font-weight: 700; /* Bolder question */
+    font-size: 1.2rem; /* Larger question text */
+    margin-bottom: 20px; /* More space below question */
+    color: #f8f8fc; /* Brighter color for question */
+    text-align: center; /* Center the question */
+}
+
+.btnDangerMt2 { /* For 'Finalizar encuesta' button */
+    background-color: #e74c3c; /* Brighter red */
+    border-color: #e74c3c;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 12px 20px;
+    margin-top: 20px; /* More space above */
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+}
+
+.btnDangerMt2:hover {
+    background-color: #c0392b;
+    border-color: #c0392b;
+    transform: translateY(-1px);
+}
+.btnDangerMt2:active {
+    transform: translateY(0);
+}
+
+.w100 { /* Custom class for width 100% */
+    width: 100%;
+}
+
+.me2 { /* Custom class for margin-right */
+    margin-right: 10px; /* You can adjust this value */
+}
+
+/* Progress bar styling */
+.progress {
+    height: 10px; /* Taller progress bar */
+    background-color: #3d3d5c; /* Darker background for the bar */
+    border-radius: 5px; /* Rounded ends */
+    overflow: hidden; /* Ensures bar stays within bounds */
+    margin-top: 5px; /* Small margin above progress bar */
+}
+
+.progressBar {
+    background-color: #6366f1; /* Primary color for votes */
+    transition: width 0.5s ease-in-out; /* Smooth transition for bar changes */
+}
+
+/* Specific styling for final results text */
+.finalResultText {
+    font-size: 0.95em;
+    color: #d0d0e0;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 5px;
+}
+
+.finalResultText span:first-child {
+    font-weight: 500;
+}
+
+.finalResultText span:last-child {
+    font-weight: 400;
+    color: #a0a0b0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .modalDialog {
+        max-width: 95%;
+        margin: 30px auto; /* Adjust margin for mobile view */
+        border-radius: 10px;
+    }
+
+    .modalHeader, .modalBody {
+        padding: 15px;
+    }
+
+    .modalTitle {
+        font-size: 1.2rem;
+    }
+
+    .modalCloseButton {
+        font-size: 1.8rem;
+    }
+
+    .formControl,
+    .btnDanger, /* Ahora se aplica directamente */
+    .btnSecondary,
+    .btnPrimary,
+    .btnDangerMt2 {
+        padding: 10px 15px; /* Adjust padding for smaller screens */
+        font-size: 0.9rem;
+    }
+
+    .formCheckLabel {
+        font-size: 0.9rem;
+    }
+
+    .pollQuestion {
+        font-size: 1.1rem;
+        margin-bottom: 15px;
+    }
+}
